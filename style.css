@@ -1,0 +1,236 @@
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #a99b9b;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.app-card {
+  background: #1e2130;
+  border-radius: 12px;
+  width: 640px;
+  min-height: 420px;
+  padding: 32px 40px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+
+.app-title {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+
+.input-row {
+  background: #2a2f45;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 12px 20px;
+  gap: 12px;
+}
+
+.input-label {
+  color: #b0b8d0;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  min-width: 60px;
+}
+
+.time-inputs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+}
+
+.time-input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e8e8ff;
+  font-size: 1.55rem;
+  font-weight: 700;
+  width: 52px;
+  text-align: center;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  /* Underline styling to match Figma */
+  border-bottom: 2px solid #4a5070;
+}
+
+.time-input::placeholder {
+  color: #4a5070;
+}
+
+.time-input:focus {
+  border-bottom-color: #c8f000;
+}
+
+.time-sep {
+  color: #e8e8ff;
+  font-size: 1.55rem;
+  font-weight: 700;
+  user-select: none;
+}
+
+
+.btn-set {
+  background: #c8f000;
+  color: #1e2130;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 22px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.btn-set:hover  { background: #b0d900; }
+.btn-set:active { transform: scale(0.97); }
+
+
+.section-heading {
+  background: #2a2f45;
+  color: #b0b8d0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 8px 28px;
+  letter-spacing: 0.03em;
+}
+
+.empty-msg {
+  color: #6a7090;
+  font-size: 0.9rem;
+}
+
+
+#timers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.timer-item {
+  background: #2a2f45;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  gap: 12px;
+  width: 100%;
+  transition: background 0.3s;
+}
+
+.timer-label {
+  color: #b0b8d0;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  min-width: 60px;
+}
+
+.timer-display {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+}
+
+.timer-num {
+  color: #e8e8ff;
+  font-size: 1.55rem;
+  font-weight: 700;
+  width: 52px;
+  text-align: center;
+}
+
+.timer-sep {
+  color: #e8e8ff;
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+
+.btn-delete {
+  background: #c8f000;
+  color: #1e2130;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 18px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.btn-delete:hover  { background: #b0d900; }
+.btn-delete:active { transform: scale(0.97); }
+
+
+.timer-item.finished {
+  background: #c8f000;
+  border-radius: 10px;
+}
+
+
+.timer-item.finished .timer-label   { display: none; }
+.timer-item.finished .timer-display { display: none; }
+
+
+.timer-up-text {
+  display: none;
+  color: #1e2130;
+  font-size: 1.4rem;
+  font-weight: 700;
+  flex: 1;
+}
+
+.timer-item.finished .timer-up-text { display: block; }
+
+
+.btn-stop {
+  display: none;
+  background: #1e2130;
+  color: #e8e8ff;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 18px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s;
+}
+
+.btn-stop:hover { background: #2a2f45; }
+
+.timer-item.finished .btn-stop   { display: block; }
+.timer-item.finished .btn-delete { display: none; }
+
+
+.error-msg {
+  color: #ff6b6b;
+  font-size: 0.8rem;
+  align-self: flex-start;
+  margin-left: 4px;
+}

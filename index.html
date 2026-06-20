@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multiple Timers App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<main class="app-card" role="main">
+  <h1 class="app-title">Multiple Timers App</h1>
+
+  <section class="input-row" aria-label="Set a new timer">
+    <span class="input-label">Set Time :</span>
+    <div class="time-inputs">
+      <input
+        class="time-input" id="input-hh"
+        type="number" min="0" max="99" placeholder="hh"
+        aria-label="Hours"
+      />
+      <span class="time-sep">:</span>
+      <input
+        class="time-input" id="input-mm"
+        type="number" min="0" max="59" placeholder="mm"
+        aria-label="Minutes"
+      />
+      <span class="time-sep">:</span>
+      <input
+        class="time-input" id="input-ss"
+        type="number" min="0" max="59" placeholder="ss"
+        aria-label="Seconds"
+      />
+    </div>
+    <button class="btn-set" id="btn-set" aria-label="Start new timer">Set</button>
+  </section>
+
+
+  <p class="error-msg" id="error-msg" role="alert" aria-live="polite"></p>
+
+
+  <h2 class="section-heading">Current Timers</h2>
+
+  <ul id="timers-list" aria-live="polite" aria-label="Active timers">
+    <li class="empty-msg" id="empty-msg">You have no timers currently!</li>
+  </ul>
+</main>
+<script src="app.js"></script>
+
+
+</body>
+</html>
